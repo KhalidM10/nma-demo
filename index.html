@@ -1,0 +1,308 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NMA Solutions Limited — The Future Is Connected</title>
+<meta name="description" content="NMA Solutions Limited is a Nairobi information technology company working across telecommunications, cybersecurity and software development.">
+<meta name="theme-color" content="#060D15">
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" href="assets/logo/nma-symbol-reversed.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/Archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/MartianMono-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/fonts.css">
+<link rel="stylesheet" href="css/styles.css">
+<script type="importmap">
+{ "imports": {
+  "three": "./vendor/three/build/three.module.js",
+  "three/addons/": "./vendor/three/addons/"
+} }
+</script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+
+<div id="loader" class="loader" aria-hidden="true">
+  <div class="loader__logo" data-loader-logo></div>
+</div>
+
+<canvas id="webgl" aria-hidden="true"></canvas>
+
+<header class="site-header">
+  <a class="brand" href="#origin"><img src="assets/logo/nma-logo-reversed.svg" alt="NMA Solutions Limited" width="188" height="46"></a>
+  <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu">
+    <span class="menu-btn__label">Menu</span>
+    <span class="menu-btn__icon" aria-hidden="true"><i></i><i></i></span>
+  </button>
+</header>
+
+<div class="menu" id="menu" hidden>
+  <nav class="menu__nav" aria-label="Main">
+    <ol>
+      <li><a href="#origin"><b>Start</b><i>The invisible network</i></a></li>
+      <li><a href="#signal"><b>Networks</b><i>Fibre, wireless, integration</i></a></li>
+      <li><a href="#shield"><b>Security</b><i>Layers, assessments, monitoring</i></a></li>
+      <li><a href="#intelligence"><b>Software</b><i>Apps, automation, APIs</i></a></li>
+      <li><a href="#alliance"><b>Partners</b><i>KONE, Cummins, Perkins, HP, Lenovo</i></a></li>
+      <li><a href="#contact"><b>Contact</b><i>Kilimani, Nairobi</i></a></li>
+    </ol>
+  </nav>
+  <div class="menu__aside">
+    <p class="mono">Visit</p>
+    <p>The Arch Place<br>Nyangumi Road, Kilimani<br>Nairobi, Kenya</p>
+    <p class="mono">Write or call</p>
+    <p><a href="mailto:info@nmasolutions.co.ke">info@nmasolutions.co.ke</a><br><a href="tel:+254746712712">+254 746 712 712</a></p>
+  </div>
+</div>
+
+<div class="progress" aria-hidden="true"><i><b></b></i></div>
+
+<main id="main">
+
+<!-- 00 ORIGIN -->
+<section class="hero" id="origin" data-chapter="0" aria-labelledby="hero-title">
+  <h1 class="hero__title" id="hero-title" data-hero>
+    <span class="line t-light"><span>Most of what we build,</span></span>
+    <span class="line t-heavy"><span>you’ll never see.</span></span>
+  </h1>
+  <div class="hero__foot" data-hero>
+    <p class="lede">The cable in the ceiling, the defence at the edge, the code behind the screen. NMA Solutions builds the systems a business only notices when they stop.</p>
+    <div class="actions">
+      <a class="cta" href="#signal">Follow the signal<i class="sig" aria-hidden="true"></i></a>
+      <a class="cta cta--quiet" href="#contact">Talk to us<i class="sig" aria-hidden="true"></i></a>
+    </div>
+  </div>
+</section>
+
+<div class="transit transit--manifesto" data-transit="0">
+  <ul class="manifesto" data-reveal>
+    <li><span class="line"><span><em>Nobody thanks</em> the cable in the ceiling.</span></span></li>
+    <li><span class="line"><span><em>Nobody sees</em> the attack that didn’t land.</span></span></li>
+    <li><span class="line"><span><em>Nobody reads</em> the code behind the checkout.</span></span></li>
+    <li class="manifesto__end"><span class="line"><span>That’s the job.</span></span></li>
+  </ul>
+</div>
+
+<!-- 01 SIGNAL -->
+<section class="chapter chapter--signal" id="signal" data-chapter="1" aria-labelledby="t-signal">
+  <p class="chapter__tag mono" data-reveal>Telecommunications</p>
+  <h2 class="title" id="t-signal" data-reveal>
+    <span class="line t-cond"><span>One cut cable</span></span>
+    <span class="line t-light"><span>shouldn’t stop your day.</span></span>
+  </h2>
+  <p class="lede chapter__lede" data-reveal>We plan, install and integrate the links between your floors, your branches and the internet: fibre where it pays, wireless where it doesn’t, and a second path so one failure isn’t an outage.</p>
+  <ul class="spec" data-reveal data-review>
+    <li>Network infrastructure</li>
+    <li>Enterprise connectivity</li>
+    <li>Fibre-optic solutions</li>
+    <li>Wireless communication</li>
+    <li>Network integration</li>
+    <li>Telecommunications infrastructure solutions</li>
+  </ul>
+
+  <figure class="lab lab--net" id="network-demo" data-reveal aria-labelledby="nd-title">
+    <figcaption class="lab__head">
+      <p class="mono">Try it — an illustrative network, not live NMA infrastructure</p>
+      <h3 id="nd-title">Take a link down. Watch the traffic find another way.</h3>
+      <p>Select any node in the middle to take it offline, and select it again to bring it back.</p>
+    </figcaption>
+    <svg class="net" viewBox="0 0 680 380" role="group" aria-label="Network between a head office and a branch office"></svg>
+    <div class="lab__foot">
+      <p class="net-status" role="status" aria-live="polite"></p>
+      <ul class="legend mono" aria-hidden="true"><li><i class="lg lg--route"></i>Route</li><li><i class="lg lg--idle"></i>Available</li><li><i class="lg lg--down"></i>Offline</li></ul>
+      <button class="cta cta--quiet" type="button" data-net-reset>Restore all nodes<i class="sig" aria-hidden="true"></i></button>
+    </div>
+  </figure>
+</section>
+
+<div class="transit" data-transit="1" aria-hidden="true"></div>
+
+<!-- 02 SHIELD -->
+<section class="chapter chapter--shield" id="shield" data-chapter="2" aria-labelledby="t-shield">
+  <p class="chapter__tag mono" data-reveal>Cybersecurity</p>
+  <h2 class="title" id="t-shield" data-reveal>
+    <span class="line t-light"><span>Assume someone</span></span>
+    <span class="line t-heavy"><span>is already trying.</span></span>
+  </h2>
+  <p class="lede chapter__lede" data-reveal>Every single defence fails eventually. So we layer them: at the edge of the network, at every login, on every device and around the data itself. Then we keep checking where you’re still exposed.</p>
+  <ul class="spec" data-reveal data-review>
+    <li>Network security</li>
+    <li>Security assessments</li>
+    <li>Endpoint protection</li>
+    <li>Data protection</li>
+    <li>Security monitoring</li>
+    <li>Risk management</li>
+    <li>Digital infrastructure protection</li>
+  </ul>
+
+  <figure class="lab lab--sec" id="security-demo" data-reveal aria-labelledby="sd-title">
+    <figcaption class="lab__head">
+      <p class="mono">Try it — simulated signals</p>
+      <h3 id="sd-title">Switch a layer off. Watch what gets through.</h3>
+      <p>The rings behind this text are the layers, and the amber points are simulated intrusion attempts. Each one stops at the first layer that is switched on.</p>
+    </figcaption>
+    <div class="toggles" role="group" aria-label="Protection layers">
+      <button type="button" class="layer" data-layer="0" aria-pressed="true"><span class="layer__name">Perimeter protection</span><span class="layer__text">Filters traffic at the edge of the network, so unwanted connections are stopped before they reach internal systems.</span></button>
+      <button type="button" class="layer" data-layer="1" aria-pressed="true"><span class="layer__name">Access control</span><span class="layer__text">Checks who and what is connecting, and limits each user to the systems they actually need.</span></button>
+      <button type="button" class="layer" data-layer="2" aria-pressed="true"><span class="layer__name">Endpoint protection</span><span class="layer__text">Protects laptops, servers and other devices, so a compromised device can be detected and contained.</span></button>
+      <button type="button" class="layer" data-layer="3" aria-pressed="true"><span class="layer__name">Data protection</span><span class="layer__text">Encrypts and backs up critical information, so it stays confidential and recoverable.</span></button>
+    </div>
+    <div class="lab__foot">
+      <p class="sec-status" role="status" aria-live="polite"></p>
+      <p class="fine">Illustrative simulation with made-up numbers. Not a security assessment, a monitoring service or a guarantee of protection.</p>
+    </div>
+  </figure>
+</section>
+
+<div class="transit" data-transit="2" aria-hidden="true"></div>
+
+<!-- 03 INTELLIGENCE -->
+<section class="chapter chapter--intel" id="intelligence" data-chapter="3" aria-labelledby="t-intel">
+  <p class="chapter__tag mono" data-reveal>Software development</p>
+  <h2 class="title" id="t-intel" data-reveal>
+    <span class="line t-light"><span>Software shaped around</span></span>
+    <span class="line t-heavy"><span>how you actually work.</span></span>
+  </h2>
+  <p class="lede chapter__lede" data-reveal>Web and mobile applications, automations and integrations, built around your processes instead of bending your people around someone else’s product.</p>
+  <ul class="spec" data-reveal data-review>
+    <li>Custom software development</li>
+    <li>Web applications</li>
+    <li>Mobile applications</li>
+    <li>Business process automation</li>
+    <li>API development and integration</li>
+    <li>Enterprise software solutions</li>
+    <li>Digital transformation solutions</li>
+  </ul>
+
+  <figure class="lab lab--arch" id="arch-demo" data-reveal aria-labelledby="ad-title">
+    <figcaption class="lab__head">
+      <p class="mono">Try it — an illustrative architecture</p>
+      <h3 id="ad-title">Follow one order through four layers and back.</h3>
+      <p>The four rings in the background are the layers of a typical business application. Switch each one on, then send an order through.</p>
+    </figcaption>
+    <div class="pipeline" role="group" aria-label="Application layers">
+      <button type="button" class="mod" data-mod="0" aria-pressed="false"><b>Interface</b></button>
+      <span class="pipe" data-link="0" aria-hidden="true"><b></b></span>
+      <button type="button" class="mod" data-mod="1" aria-pressed="false"><b>Application</b></button>
+      <span class="pipe" data-link="1" aria-hidden="true"><b></b></span>
+      <button type="button" class="mod" data-mod="2" aria-pressed="false"><b>API</b></button>
+      <span class="pipe" data-link="2" aria-hidden="true"><b></b></span>
+      <button type="button" class="mod" data-mod="3" aria-pressed="false"><b>Database</b></button>
+    </div>
+    <div class="arch__panel">
+      <p class="arch__explain" aria-live="polite">Start with the interface: the screen people actually use.</p>
+      <ol class="arch__log mono" aria-live="polite"></ol>
+    </div>
+    <div class="lab__foot">
+      <button class="cta" type="button" data-arch-send disabled>Send an order<i class="sig" aria-hidden="true"></i></button>
+      <button class="cta cta--quiet" type="button" data-arch-all>Switch on all layers<i class="sig" aria-hidden="true"></i></button>
+    </div>
+  </figure>
+</section>
+
+<div class="transit" data-transit="3" aria-hidden="true"></div>
+
+<!-- 04 ALLIANCE -->
+<section class="chapter chapter--alliance" id="alliance" data-chapter="4" aria-labelledby="t-alliance">
+  <p class="chapter__tag mono" data-reveal>Partners</p>
+  <h2 class="title" id="t-alliance" data-reveal>
+    <span class="line t-cond"><span>Power, lifts, compute.</span></span>
+    <span class="line t-light"><span>From names you already know.</span></span>
+  </h2>
+  <p class="lede chapter__lede" data-reveal data-review>Generators that keep the network up when the grid doesn’t. Lifts in the buildings we wire. The laptops and servers at the end of every cable.</p>
+
+  <div class="showcase" data-showcase>
+    <div class="showcase__pin">
+      <nav class="showcase__rail" aria-label="Partners">
+      <button type="button" data-goto="0"><span>KONE</span><i><b></b></i></button>
+      <button type="button" data-goto="1"><span>Cummins</span><i><b></b></i></button>
+      <button type="button" data-goto="2"><span>Perkins</span><i><b></b></i></button>
+      <button type="button" data-goto="3"><span>HP</span><i><b></b></i></button>
+      <button type="button" data-goto="4"><span>Lenovo</span><i><b></b></i></button>
+      </nav>
+      <div class="pslides">
+      <article class="pslide" data-slide="0" aria-labelledby="ps-0" style="--chars:4">
+        <h3 class="pslide__name" id="ps-0" aria-label="KONE"><span aria-hidden="true">K</span><span aria-hidden="true">O</span><span aria-hidden="true">N</span><span aria-hidden="true">E</span></h3>
+        <img class="pslide__logo" data-shape="wide" src="assets/partners/kone-mono.png" alt="KONE logo" decoding="async">
+        <p class="pslide__field">Lifts, escalators and automatic building doors.</p>
+        <a class="cta cta--quiet pslide__link" href="https://www.kone.com/" target="_blank" rel="noopener">Visit KONE<i class="sig" aria-hidden="true"></i></a>
+      </article>
+      <article class="pslide" data-slide="1" aria-labelledby="ps-1" style="--chars:7">
+        <h3 class="pslide__name" id="ps-1" aria-label="Cummins"><span aria-hidden="true">C</span><span aria-hidden="true">U</span><span aria-hidden="true">M</span><span aria-hidden="true">M</span><span aria-hidden="true">I</span><span aria-hidden="true">N</span><span aria-hidden="true">S</span></h3>
+        <img class="pslide__logo" data-shape="square" src="assets/partners/cummins-mono.png" alt="Cummins logo" decoding="async">
+        <p class="pslide__field">Generators and engines: standby power for when the grid drops.</p>
+        <a class="cta cta--quiet pslide__link" href="https://www.cummins.com/" target="_blank" rel="noopener">Visit Cummins<i class="sig" aria-hidden="true"></i></a>
+      </article>
+      <article class="pslide" data-slide="2" aria-labelledby="ps-2" style="--chars:7">
+        <h3 class="pslide__name" id="ps-2" aria-label="Perkins"><span aria-hidden="true">P</span><span aria-hidden="true">E</span><span aria-hidden="true">R</span><span aria-hidden="true">K</span><span aria-hidden="true">I</span><span aria-hidden="true">N</span><span aria-hidden="true">S</span></h3>
+        <img class="pslide__logo" data-shape="word" src="assets/partners/perkins-mono.png" alt="Perkins logo" decoding="async">
+        <p class="pslide__field">Diesel and gas engines for generator sets and industrial machines.</p>
+        <a class="cta cta--quiet pslide__link" href="https://www.perkins.com/" target="_blank" rel="noopener">Visit Perkins<i class="sig" aria-hidden="true"></i></a>
+      </article>
+      <article class="pslide" data-slide="3" aria-labelledby="ps-3" style="--chars:2">
+        <h3 class="pslide__name" id="ps-3" aria-label="HP"><span aria-hidden="true">H</span><span aria-hidden="true">P</span></h3>
+        <img class="pslide__logo" data-shape="square" src="assets/partners/hp-mono.png" alt="HP logo" decoding="async">
+        <p class="pslide__field">Laptops, desktops, workstations and printers.</p>
+        <a class="cta cta--quiet pslide__link" href="https://www.hp.com/" target="_blank" rel="noopener">Visit HP<i class="sig" aria-hidden="true"></i></a>
+      </article>
+      <article class="pslide" data-slide="4" aria-labelledby="ps-4" style="--chars:6">
+        <h3 class="pslide__name" id="ps-4" aria-label="Lenovo"><span aria-hidden="true">L</span><span aria-hidden="true">E</span><span aria-hidden="true">N</span><span aria-hidden="true">O</span><span aria-hidden="true">V</span><span aria-hidden="true">O</span></h3>
+        <img class="pslide__logo" data-shape="word" src="assets/partners/lenovo-mono.png" alt="Lenovo logo" decoding="async">
+        <p class="pslide__field">Laptops, servers and data-centre infrastructure.</p>
+        <a class="cta cta--quiet pslide__link" href="https://www.lenovo.com/" target="_blank" rel="noopener">Visit Lenovo<i class="sig" aria-hidden="true"></i></a>
+      </article>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="transit" data-transit="4" aria-hidden="true"></div>
+
+<!-- 05 CONTACT -->
+<section class="chapter chapter--contact" id="contact" data-chapter="5" aria-labelledby="t-close">
+  <h2 class="title title--closing" id="t-close" data-reveal>
+    <span class="line t-light"><span>Tell us what’s running</span></span>
+    <span class="line t-heavy"><span>behind your walls.</span></span>
+  </h2>
+
+  <div class="contact" data-reveal>
+    <p class="chapter__tag mono">Start here</p>
+    <p class="contact__lead">Or what should be. Write or call; we’re on Nyangumi Road in Kilimani.</p>
+    <p class="contact__big"><a href="mailto:info@nmasolutions.co.ke">info@nmasolutions.co.ke</a></p>
+    <p class="contact__big"><a href="tel:+254746712712">+254 746 712 712</a></p>
+    <dl class="contact__details">
+      <div><dt class="mono">Visit</dt><dd>The Arch Place<br>Nyangumi Road, Kilimani<br>Nairobi, Kenya</dd></div>
+      <div><dt class="mono">Postal address</dt><dd>6392-00100<br>Nairobi, Kenya</dd></div>
+    </dl>
+  </div>
+</section>
+
+<section class="location" id="location" aria-labelledby="t-location">
+  <div class="map" id="map" role="region" aria-label="Map of The Arch Place, Nyangumi Road, Kilimani, Nairobi"></div>
+  <div class="location__info">
+    <p class="mono">Where the signal lands</p>
+    <h2 id="t-location">The Arch Place</h2>
+    <p>Nyangumi Road, Kilimani<br>Nairobi, Kenya</p>
+    <p class="data location__coords">1.2864° S · 36.7893° E</p>
+    <a class="cta cta--quiet" href="https://www.google.com/maps/search/?api=1&amp;query=The+Arch+Place+Nyangumi+Road+Kilimani+Nairobi" target="_blank" rel="noopener">Directions in Google Maps<i class="sig" aria-hidden="true"></i></a>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-footer">
+  <a class="footer__logo" href="#origin" aria-label="NMA Solutions Limited, back to top"><img src="assets/logo/nma-logo-reversed.svg" alt="" width="1873" height="459" loading="lazy"></a>
+  <div class="footer__row">
+    <p class="mono">Networks, security and software, from Kilimani</p>
+    <p class="mono">The Arch Place, Nyangumi Road, Kilimani · 6392-00100 Nairobi</p>
+    <button class="mono footer__motion" type="button" data-motion-toggle aria-pressed="false">Reduce motion</button>
+  </div>
+  <p class="fine">© <span data-year>2026</span> NMA Solutions Limited. KONE, Cummins, Perkins, HP and Lenovo are trademarks of their respective owners. Building outlines © OpenStreetMap contributors.</p>
+</footer>
+
+
+
+<noscript><style>.loader{display:none}html [data-reveal],html [data-hero]{opacity:1}</style></noscript>
+<script type="module" src="js/main.js"></script>
+</body>
+</html>
