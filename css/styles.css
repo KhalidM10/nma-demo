@@ -400,3 +400,6 @@ html.menu-open .site-header .brand { opacity: 1; transform: none; }
   .manifesto { font-size: 7.4vw; }
   .manifesto li { padding-left: calc(var(--i, 0) * 4vw); }
 }
+.location__credit { margin-top: 28px; font-size: .74rem; line-height: 1.55; color: var(--steel); max-width: 34ch; }
+.location__credit a { color: var(--platinum); text-decoration: underline; text-decoration-color: rgba(2,207,145,.6); text-underline-offset: 3px; }
+.location__credit a:hover { color: var(--emerald); }
