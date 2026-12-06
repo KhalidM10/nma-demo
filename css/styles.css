@@ -403,3 +403,7 @@ html.menu-open .site-header .brand { opacity: 1; transform: none; }
 .location__credit { margin-top: 28px; font-size: .74rem; line-height: 1.55; color: var(--steel); max-width: 34ch; }
 .location__credit a { color: var(--platinum); text-decoration: underline; text-decoration-color: rgba(2,207,145,.6); text-underline-offset: 3px; }
 .location__credit a:hover { color: var(--emerald); }
+.footer__base { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 12px 32px; }
+.footer__credit a { color: var(--platinum); font-weight: 600; display: inline-flex; align-items: center; gap: 10px; }
+.footer__credit .sig { width: 36px; margin-left: 0; }
+.footer__credit a:hover { color: var(--emerald); }
