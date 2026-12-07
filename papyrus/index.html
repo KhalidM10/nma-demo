@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>NMA Solutions</title>
+<meta name="description" content="NMA Solutions Limited, Nairobi: telecommunications, cybersecurity and software development.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hepta+Slab:wght@400..800&family=Instrument+Sans:wght@400..700&display=swap">
+<script>document.documentElement.className='js';onerror=()=>{document.documentElement.className=''}</script>
+<style>
+/* VOICE   a Nairobi IT firm that speaks like a master mason
+   IDEA    every kingdom ran on a message that arrives, a door that holds and a record nobody loses. So does a business
+   PICTURE a carved temple wall, lit only by the torch under your finger: half its signs are ancient, half are routers and padlocks
+   COLOUR  bitumen brown and papyrus, with the jewel inlays: faience turquoise, lapis, carnelian, gold
+   TYPE    Hepta Slab, because slab letters have been called "Egyptian" since 1816, with Instrument Sans
+   LAYOUT  phone first: words, torchlit wall, cubit rod in one screen */
+:root{color-scheme:light;--bit:#1d130d;--umb:#33231a;--pap:#ead8b0;--pale:#f6ebd0;--ink:#24160d;--gold:#dca63f;--fai:#0a7d5b;--lap:#234a9c;--car:#a8341a;--g:max(20px,5vw);--w:1240px}
+*{box-sizing:border-box;min-width:0}
+html{background:var(--bit);-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bit);color:var(--ink);font:400 17px/1.5 "Instrument Sans","Helvetica Neue",Arial,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+h1,h2,h3,p,ul,ol,address{margin:0;padding:0;font-style:normal}ul,ol{list-style:none}
+h1,h2,h3,.say,.word{font-family:"Hepta Slab",Rockwell,Georgia,serif;font-weight:560;letter-spacing:-.035em;line-height:1.1;text-wrap:balance}
+h1{font-size:clamp(38px,10.3vw,84px);line-height:1.04;font-weight:600}
+h2{font-size:clamp(31px,8vw,56px);line-height:1.1}
+h3{font-size:24px}
+a{color:inherit}button,input,select,textarea{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--car);outline-offset:3px}.dark :focus-visible,.bar :focus-visible{outline-color:var(--gold)}
+.in{width:100%;max-width:calc(var(--w) + 2*var(--g));margin-inline:auto;padding-inline:var(--g)}
+.pap{background:var(--pap);background-image:var(--fib);background-size:512px 512px;position:relative}
+.dark{color:var(--pale);position:relative}
+#wall{position:fixed;inset:0 auto auto 0;width:100vw;height:100vh;height:100lvh;z-index:0;display:block;pointer-events:none}
+main,footer{position:relative;z-index:1}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 20px;border-radius:2px;border:1.5px solid currentColor;background:none;text-decoration:none;font-weight:560;font-size:16px;cursor:pointer;transition:transform .16s cubic-bezier(.23,1,.32,1),background-color .16s;white-space:nowrap}
+.btn:active{transform:scale(.97)}.btn.fill{background:var(--gold);border-color:var(--gold);color:var(--ink)}
+@media(hover:hover){.btn.fill:hover{background:#efc063;border-color:#efc063}}
+.lead{max-width:32em;margin-top:14px;font-size:18px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+
+.bar{position:fixed;inset:0 0 auto 0;z-index:30;color:var(--pale);transition:transform .35s cubic-bezier(.23,1,.32,1),color .25s,background-color .25s}
+.bar .in{display:flex;align-items:center;justify-content:space-between;height:64px}
+.bar.ink{color:var(--ink);background:rgba(234,216,176,.95)}.bar.up{transform:translateY(-100%)}.bar.open{color:var(--pale);background:none;transform:none}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;min-height:44px;font-weight:560;font-size:17px;letter-spacing:-.01em}
+.logo svg{height:38px;width:auto;aspect-ratio:2025/500;display:block}.gr{fill:#14c48d}.bar.ink .gr,.pap .gr{fill:#0c9a6f}
+.mb{background:none;border:0;min-height:44px;padding:0 0 0 16px;display:flex;gap:11px;align-items:center;cursor:pointer;font-weight:500}
+.mb i{display:block;width:22px;height:9px;border-block:2px solid;transition:height .2s}.mb[aria-expanded=true] i{height:2px;border-bottom:0}
+.menu{position:fixed;inset:0;z-index:29;background:#2a1a11;color:var(--pale);padding:92px var(--g) 36px;display:flex;flex-direction:column;justify-content:space-between;clip-path:inset(0 0 100% 0);visibility:hidden;transition:clip-path .45s cubic-bezier(.77,0,.175,1),visibility 0s .45s}
+.menu.on{clip-path:inset(0);visibility:visible;transition:clip-path .45s cubic-bezier(.77,0,.175,1)}
+.menu div a{display:block;text-decoration:none;font:560 clamp(29px,7.6vw,52px)/1.5 "Hepta Slab",serif;letter-spacing:-.035em}
+.menu p a{display:inline-block;padding:8px 0}
+#rope{position:fixed;right:5px;top:0;width:14px;height:100%;z-index:20;pointer-events:none}
+#rope i{position:absolute;left:50%;top:0;width:1.5px;margin-left:-.75px;height:100%;background:var(--gold);transform-origin:0 0;transform:scaleY(0)}
+#rope b{position:absolute;left:0;top:0;width:14px;height:18px;background:linear-gradient(90deg,#f0d9a0 60%,#b98a45 60%);border:1.2px solid #24160d;border-radius:1px}
+
+.hero{min-height:100vh;min-height:100svh;display:flex;flex-direction:column;padding-top:84px;cursor:none;touch-action:pan-y}
+.hero .in{flex:1;display:flex;flex-direction:column}
+.hero h1 span{display:block;white-space:nowrap;width:max-content}
+.js .hero h1{opacity:0}
+.hero p{max-width:30em;margin-top:18px;color:#ecdcbd}
+.cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}.hero .cta .btn{cursor:pointer;background-color:rgba(29,19,13,.6)}.hero .cta .fill{background-color:var(--gold)}
+.pic{flex:1;min-height:220px;display:flex;align-items:flex-end;padding-bottom:16px}
+.pic p{font-size:15px;color:#d9c39a;margin:0;max-width:22em;text-shadow:0 0 8px #1d130d,0 0 3px #1d130d}
+.rodwrap{background:var(--pap);background-image:var(--fib);background-size:512px 512px;padding-bottom:6px;color:var(--ink)}
+#rod{display:block;width:100%;height:78px}
+#rod text{font:500 13px "Instrument Sans",sans-serif}
+.rodwrap p{max-width:none;margin:2px 0 0;color:#5b4128;font-size:15px}
+.hero .rodwrap .in{display:block}
+
+#roll{position:fixed;left:0;top:0;width:100%;height:200px;z-index:2;pointer-events:none;display:none}
+.fact{color:#5b4128;font-size:16px;max-width:26em;margin-top:64px}
+#cord{display:block;width:100%;height:210px;margin-top:-10px}
+#walk{display:block;width:100%;height:150px;margin-bottom:56px}
+.turn{padding:0 0 10px;overflow:clip}.turn .fact{margin-top:0}#scarab{display:block;width:100%;height:190px}
+.gate{height:260vh;contain:paint}.gs{position:sticky;top:0;height:100vh;height:100lvh;overflow:hidden}
+.gt{position:absolute;left:0;right:0;top:46%;transform:translateY(-50%);text-align:center;padding:0 12vw;font:560 clamp(27px,7vw,56px)/1.16 "Hepta Slab",Rockwell,serif;letter-spacing:-.03em;text-wrap:balance}
+.door{position:absolute;top:0;left:0;width:50.2%;height:100%;transform:translateX(-101%);will-change:transform}.door.r{left:auto;right:0;transform:translateX(101%)}
+#gfx{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}#gseal{position:absolute;left:50%;top:46%;width:136px;height:136px;opacity:0;pointer-events:none}#gseal svg{width:100%;height:100%;overflow:visible;display:block}
+.job header svg path{fill:#24160d;stroke:#24160d;stroke-width:4;stroke-dasharray:1;transition:stroke-dashoffset 1.8s cubic-bezier(.4,0,.2,1),fill-opacity .7s 1.2s}.job.wait:not(.on) header svg path{stroke-dashoffset:1;fill-opacity:0}
+.state{padding:64px 0 0;overflow-x:clip}
+#cart{display:block;width:min(100%,300px);height:auto;margin:0 0 12px -4px;overflow:visible}
+.state .cap{color:#5b4128;font-size:15px;margin-bottom:36px}
+.say{position:relative;font-size:clamp(27px,6.9vw,52px);line-height:1.24;max-width:20em;font-weight:520;text-wrap:pretty}
+.say canvas{position:absolute;left:-60px;top:-30px;pointer-events:none}
+
+.yard{height:620vh;position:relative;contain:paint}
+.stage{position:sticky;top:0;height:100vh;height:100lvh;overflow:hidden;background:var(--bit)}
+.stage>.sh{position:absolute;inset:0}
+.ring,.nite{clip-path:circle(0 at 50% 50%)}
+.ring{background:var(--gold)}
+.nite{background:var(--stars) 0 0/512px 512px repeat-x,linear-gradient(#130c12 0,#2b1814 34%,#5d3219 calc(100svh - 372px),#9b5b25 calc(100svh - 318px),#33200f calc(100svh - 317px),#1d130d calc(100svh - 200px))}
+.stage h2{position:absolute;left:0;right:0;top:72px;transition:color .25s}
+#temple{position:absolute;left:0;top:112px;width:100%;height:calc(100svh - 112px - 226px);display:block}
+.steps{position:absolute;left:0;right:0;top:calc(100svh - 226px);height:226px;transition:color .25s}
+.course{display:grid;grid-template-columns:repeat(5,1fr);gap:3px;height:11px;margin-bottom:18px}
+.course i{border:1.5px solid;background:linear-gradient(currentColor,currentColor) 0 0/calc(var(--f,0)*100%) 100% no-repeat}
+.steps ol{position:relative}
+.steps li{position:absolute;inset:0 0 auto 0;opacity:0;transform:translateY(10px);transition:opacity .28s,transform .4s cubic-bezier(.23,1,.32,1);visibility:hidden}
+.steps li.on{opacity:1;transform:none;visibility:visible}
+.steps h3{font-size:clamp(27px,6.9vw,42px)}
+.steps p{margin-top:9px;max-width:30em}
+
+.stone{padding:20px 0 260px;background:var(--bit)}
+.ashlar{display:grid;grid-template-columns:repeat(20,minmax(0,1fr));gap:3px;margin-top:38px;background:#0f0805;padding:3px}
+.ashlar li{grid-column:span 20;min-height:126px;padding:18px 16px 14px;display:flex;flex-direction:column;justify-content:space-between;position:relative;overflow:hidden;color:#2a1a0e;background:radial-gradient(circle 240px at calc(var(--mx,-400px) - var(--ox,0px)) calc(var(--my,-400px) - var(--oy,0px)),rgba(255,196,110,.75),rgba(255,180,90,0)),var(--fib),linear-gradient(170deg,#b99865,#97774a);background-blend-mode:soft-light,multiply,normal;box-shadow:inset 2px 2px 0 rgba(255,235,190,.4),inset -3px -3px 0 rgba(40,20,8,.42)}
+.ashlar b{font:700 clamp(21px,6.3vw,44px)/1 "Hepta Slab",serif;letter-spacing:.005em;color:#7a2410;text-shadow:0 1px 0 rgba(255,232,186,.55),0 -1px 0 rgba(30,12,4,.35)}
+.ashlar span{font-size:15px;font-weight:520;line-height:1.3}
+.ashlar .s6{grid-column:span 12}.ashlar .s4{grid-column:span 8}.ashlar .s5{grid-column:span 10}.ashlar .s5b{grid-column:span 10}
+
+#burn{position:absolute;left:0;bottom:calc(100% - 2px);width:100%;height:270px;display:block;pointer-events:none}
+.jobs{padding:56px 0 110px}
+.job{border-top:2px solid;margin-top:56px;padding-top:14px}
+.job header{display:grid;grid-template-columns:auto 1fr auto;gap:0 14px;align-items:center}
+.job header svg{height:50px;width:58px;grid-row:span 2}
+.job header h3{line-height:1.15;font-size:clamp(20px,5.6vw,26px)}
+.job header em{font-style:normal;grid-column:2;color:#5b4128}
+.job header span{color:var(--car);font-weight:600;white-space:nowrap;font-variant-numeric:tabular-nums;grid-column:3;grid-row:1/3}
+.job canvas{display:block;width:100%;height:310px;margin:16px 0;touch-action:pan-y;cursor:pointer;border-radius:2px}
+#t-msg{background:#1a100c}
+.job p{max-width:34em}
+.job ul{margin-top:14px;border-top:1px solid rgba(36,22,13,.28)}
+.job li{padding:11px 0;border-bottom:1px solid rgba(36,22,13,.28)}
+.scribe{margin:16px 0;padding:20px 16px 22px;background:var(--pale);border:1.5px solid rgba(36,22,13,.5)}
+.scribe label{display:block;font-weight:560}
+.scribe input{width:100%;min-height:50px;font-size:20px;font-weight:500;border:0;border-bottom:2px solid var(--ink);border-radius:0;background:none;padding:0;outline-offset:2px}
+.scribe input::placeholder{color:#6f5a42;opacity:1}
+#name{display:block;width:100%;margin-top:22px;overflow:visible}
+#name text{font:600 13px "Instrument Sans",sans-serif;fill:#6b4a2a}
+
+.letter{padding:20px 0 110px}
+.two{display:grid;gap:70px;margin-top:36px}
+.sheet{position:relative;max-width:640px}
+.sheet>svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.sheet form{position:relative;padding:40px 30px 46px;display:grid;gap:16px}
+.sheet label{font-weight:560;display:grid;gap:4px}
+.sheet input,.sheet select,.sheet textarea{width:100%;min-height:48px;font-size:17px;background:none;border:0;border-bottom:1.5px solid rgba(36,22,13,.65);border-radius:0;padding:8px 0;appearance:none;-webkit-appearance:none}
+.sheet textarea{resize:vertical;min-height:84px;line-height:1.45}.sheet ::placeholder{color:#735a3c;opacity:1}
+.sealrow p{font-size:16px;overflow-wrap:anywhere}.sealrow{display:flex;gap:18px;align-items:center;margin-top:8px}
+.seal{flex:none;width:104px;height:104px;border:0;padding:0;background:none;cursor:pointer;border-radius:50%;transition:transform .18s cubic-bezier(.23,1,.32,1)}
+.seal svg{width:100%;height:100%;display:block;overflow:visible}
+.seal:active{transform:scale(.9)}.seal.hit{animation:hit .5s cubic-bezier(.23,1,.32,1)}
+@keyframes hit{0%{transform:scale(1.55) rotate(-14deg)}45%{transform:scale(.88) rotate(2deg)}100%{transform:none}}
+.arch svg{display:block;width:100%;max-width:470px;overflow:visible}
+.arch .st{transition:transform .8s cubic-bezier(.23,1,.32,1),opacity .3s}
+.arch:not(.on) .st{opacity:0;transform:translate(var(--dx),var(--dy))}
+.reach{margin-top:26px;display:grid;gap:2px}
+.reach a{display:inline-block;padding:7px 0;font-weight:600;font-size:19px;overflow-wrap:anywhere}
+
+.end{padding:110px 0 0;cursor:none;touch-action:pan-y}.end a{cursor:pointer}
+.end h2{max-width:13em}
+.carve{height:min(92vw,520px);margin:10px 0 0}
+.foot{padding-bottom:30px;display:grid;gap:14px;color:#e6d3ab;text-shadow:0 0 8px #1d130d}
+.by{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:2px 24px;margin-top:8px;padding-top:12px;border-top:1px solid rgba(246,235,208,.28);font-size:15px}.by a{display:inline-flex;align-items:center;gap:.35em;min-height:44px;text-decoration:none;color:#f6ebd0}.by b{font-weight:600;color:#efc063;text-decoration:underline;text-underline-offset:4px}
+
+@media(min-width:900px){
+  .hero{padding-top:0;min-height:max(100svh,720px)}.hero>.in{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);grid-template-rows:1fr auto auto auto 1fr}
+  .hero h1{grid-row:2;font-size:clamp(58px,6vw,92px)}.hero p{grid-row:3}.hero .cta{grid-row:4}.hero .pic{grid-column:2;grid-row:1/6;justify-content:flex-end}
+  .stage h2{top:96px;padding-right:60vw;font-size:44px}#temple{top:0;height:100svh}.nite{background:var(--stars) 0 0/512px 512px repeat-x,linear-gradient(#130c12 0,#2b1814 34%,#5d3219 56%,#9b5b25 65.9%,#33200f 66%,#1d130d 92%)}
+  .steps{top:0;height:100svh;display:flex;align-items:center}.steps .wrap{width:370px;padding-top:110px}.steps ol{height:210px}
+  .ashlar .s6{grid-column:span 6}.ashlar .s4{grid-column:span 4}.ashlar .full{grid-column:span 10}.ashlar .s5{grid-column:span 9}.ashlar .s5b{grid-column:span 11}.ashlar li{min-height:170px}
+  .job{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:0 60px}.job header{grid-column:1/-1}.job .big{grid-column:2;grid-row:2}.job canvas{height:420px}.job .tx{align-self:center}
+  .job:nth-of-type(even) .big{grid-column:1}.job:nth-of-type(even) .tx{grid-column:2;grid-row:2}
+  .two{grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);align-items:start}
+  .carve{height:420px}.foot{grid-template-columns:repeat(3,minmax(0,1fr))}.by{grid-column:1/-1}
+}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.yard{height:auto}.stage{position:relative;height:auto;padding-bottom:40px}.stage h2{position:relative;top:0;padding-top:84px}.steps{position:relative!important}#temple{position:relative;top:0;height:420px}.steps{position:static;height:auto}.steps li{position:static;opacity:1;visibility:visible;transform:none;margin-bottom:24px}.course{display:none}.gate{height:100vh}}
+</style>
+</head>
+<body>
+<canvas id="wall" aria-hidden="true"></canvas>
+<div id="rope" aria-hidden="true"><i></i><b></b></div>
+<canvas id="roll" aria-hidden="true"></canvas>
+<header class="bar" id="bar"><div class="in">
+  <a class="logo" href="#top" aria-label="NMA Solutions Limited, top of page"><svg data-logo="full" data-sub="M894.6 594.5Q885.3 594.5 876.8 591.7Q868.3 588.9 863.1 584.5L869.2 569.5Q874.2 573.5 881 576Q887.8 578.5 894.7 578.5Q900 578.5 903.3 577.3Q906.6 576.2 908.1 574.1Q909.6 572 909.6 569.3Q909.6 565.8 907.2 563.8Q904.8 561.8 900.8 560.5Q896.8 559.2 892 558Q887.2 556.9 882.4 555.2Q877.6 553.4 873.6 550.7Q869.6 548 867.1 543.6Q864.6 539.2 864.6 532.3Q864.6 524.9 868.2 518.9Q871.8 512.8 879.1 509.1Q886.3 505.5 897.3 505.5Q904.6 505.5 911.6 507.4Q918.7 509.3 924.1 513.1L918.6 528.3Q913.2 524.8 907.8 523.2Q902.3 521.5 897.2 521.5Q892 521.5 888.6 522.8Q885.3 524.2 883.9 526.4Q882.4 528.5 882.4 531.3Q882.4 534.6 884.9 536.7Q887.3 538.7 891.3 539.9Q895.3 541.2 900.1 542.4Q904.9 543.6 909.7 545.2Q914.5 546.8 918.5 549.5Q922.5 552.2 925 556.6Q927.4 561.1 927.4 567.8Q927.4 575.1 923.8 581.1Q920.2 587.1 912.9 590.8Q905.7 594.5 894.6 594.5ZM981 594.5Q971.8 594.5 964 591.2Q956.2 587.8 950.5 581.8Q944.8 575.8 941.7 567.7Q938.5 559.6 938.5 550Q938.5 540.4 941.7 532.3Q944.8 524.2 950.6 518.2Q956.3 512.2 964 508.8Q971.8 505.5 980.9 505.5Q990 505.5 997.7 508.8Q1005.4 512.2 1011.1 518.2Q1016.8 524.2 1020 532.2Q1023.2 540.3 1023.2 550Q1023.2 559.6 1020 567.8Q1016.8 575.9 1011.1 581.9Q1005.4 587.8 997.7 591.2Q990 594.5 981 594.5ZM980.9 577.5Q986 577.5 990.4 575.6Q994.8 573.6 998.1 569.9Q1001.4 566.2 1003.2 561.2Q1005.1 556.1 1005.1 550Q1005.1 543.9 1003.2 538.8Q1001.4 533.8 998.2 530.1Q994.9 526.4 990.5 524.4Q986 522.5 980.9 522.5Q975.7 522.5 971.3 524.4Q966.9 526.4 963.6 530.1Q960.3 533.8 958.5 538.8Q956.6 543.9 956.6 550Q956.6 556 958.5 561.1Q960.3 566.2 963.5 569.9Q966.8 573.6 971.2 575.6Q975.7 577.5 980.9 577.5ZM1040.3 593V507H1058.2V576.8H1097.1V593ZM1145.2 594.5Q1128.7 594.5 1119.4 584.3Q1110.1 574.1 1110.1 555.2V507H1128V554.4Q1128 566.7 1132.6 572.1Q1137.1 577.5 1145.3 577.5Q1153.4 577.5 1158 572.1Q1162.5 566.7 1162.5 554.4V507H1180.2V555.2Q1180.2 574.1 1170.9 584.3Q1161.6 594.5 1145.2 594.5ZM1217.6 593V523.2H1192.8V507H1260.3V523.2H1235.5V593ZM1273.5 593V507H1291.4V593ZM1351 594.5Q1341.9 594.5 1334.1 591.2Q1326.3 587.8 1320.6 581.8Q1314.9 575.8 1311.7 567.7Q1308.6 559.6 1308.6 550Q1308.6 540.4 1311.7 532.3Q1314.9 524.2 1320.6 518.2Q1326.4 512.2 1334.1 508.8Q1341.9 505.5 1350.9 505.5Q1360.1 505.5 1367.8 508.8Q1375.5 512.2 1381.2 518.2Q1386.9 524.2 1390.1 532.2Q1393.3 540.3 1393.3 550Q1393.3 559.6 1390.1 567.8Q1386.9 575.9 1381.2 581.9Q1375.5 587.8 1367.8 591.2Q1360.1 594.5 1351 594.5ZM1350.9 577.5Q1356.1 577.5 1360.5 575.6Q1364.9 573.6 1368.2 569.9Q1371.5 566.2 1373.3 561.2Q1375.1 556.1 1375.1 550Q1375.1 543.9 1373.3 538.8Q1371.5 533.8 1368.2 530.1Q1365 526.4 1360.5 524.4Q1356.1 522.5 1350.9 522.5Q1345.7 522.5 1341.4 524.4Q1337 526.4 1333.7 530.1Q1330.4 533.8 1328.5 538.8Q1326.7 543.9 1326.7 550Q1326.7 556 1328.5 561.1Q1330.4 566.2 1333.6 569.9Q1336.9 573.6 1341.3 575.6Q1345.7 577.5 1350.9 577.5ZM1410.4 593V507H1425.2L1463.7 559.2V507H1481.4V593H1466.7L1428.1 540.8V593ZM1528.8 594.5Q1519.5 594.5 1511 591.7Q1502.5 588.9 1497.3 584.5L1503.4 569.5Q1508.4 573.5 1515.2 576Q1522 578.5 1528.9 578.5Q1534.2 578.5 1537.5 577.3Q1540.8 576.2 1542.3 574.1Q1543.9 572 1543.9 569.3Q1543.9 565.8 1541.4 563.8Q1539 561.8 1535 560.5Q1531 559.2 1526.2 558Q1521.4 556.9 1516.6 555.2Q1511.8 553.4 1507.8 550.7Q1503.8 548 1501.3 543.6Q1498.9 539.2 1498.9 532.3Q1498.9 524.9 1502.5 518.9Q1506 512.8 1513.3 509.1Q1520.5 505.5 1531.5 505.5Q1538.8 505.5 1545.9 507.4Q1552.9 509.3 1558.3 513.1L1552.8 528.3Q1547.4 524.8 1542 523.2Q1536.6 521.5 1531.4 521.5Q1526.2 521.5 1522.9 522.8Q1519.5 524.2 1518.1 526.4Q1516.7 528.5 1516.7 531.3Q1516.7 534.6 1519.1 536.7Q1521.5 538.7 1525.5 539.9Q1529.5 541.2 1534.3 542.4Q1539.1 543.6 1543.9 545.2Q1548.7 546.8 1552.7 549.5Q1556.7 552.2 1559.2 556.6Q1561.7 561.1 1561.7 567.8Q1561.7 575.1 1558 581.1Q1554.4 587.1 1547.1 590.8Q1539.9 594.5 1528.8 594.5ZM1612.5 593V507H1630.4V576.8H1669.2V593ZM1683 593V507H1700.9V593ZM1722.9 593V507H1737.7L1766.7 560.4L1795.2 507H1809.9L1810.1 593H1793.3L1793.2 541.4L1770.4 583.9H1762.3L1739.7 542.5V593ZM1832.1 593V507H1850V593ZM1888.1 593V523.2H1863.3V507H1930.7V523.2H1906V593ZM1944 593V507H2002.5V523H1961.8V541.6H1997.7V557.1H1961.8V577H2003.9V593ZM2021.8 593V507H2057Q2069.6 507 2079.2 512.3Q2088.9 517.7 2094.3 527.3Q2099.7 536.9 2099.7 550Q2099.7 563 2094.3 572.7Q2088.9 582.3 2079.2 587.7Q2069.6 593 2057 593ZM2039.8 576.7H2056.1Q2063.9 576.7 2069.6 573.4Q2075.3 570.1 2078.4 564.1Q2081.6 558.1 2081.6 550Q2081.6 541.8 2078.4 535.8Q2075.3 529.9 2069.6 526.6Q2063.9 523.3 2056.1 523.3H2039.8Z" aria-hidden="true"></svg></a>
+  <button class="mb" id="mb" aria-expanded="false" aria-controls="menu"><span>Menu</span><i></i></button>
+</div></header>
+<nav class="menu" id="menu" aria-label="Main"><div><a href="#jobs">What we do</a><a href="#how">How we build</a><a href="#stone">Our partners</a><a href="#scribe">Write your name</a><a href="#talk">Talk to us</a></div>
+  <p><a href="tel:+254746712712">+254 746 712 712</a><br><a href="mailto:info@nmasolutions.co.ke">info@nmasolutions.co.ke</a></p></nav>
+
+<main id="top">
+<section class="hero dark" id="hero" data-tone="dark">
+  <div class="in">
+    <h1 id="h1"><span>Technology</span><span>that stays</span><span>standing.</span></h1>
+    <p>NMA Solutions handles telecommunications, cybersecurity and software for businesses in Nairobi.</p>
+    <div class="cta"><a class="btn fill" href="#talk">Talk to us</a><a class="btn" href="tel:+254746712712">+254 746 712 712</a></div>
+    <div class="pic" id="pic"><p>You’re holding the torch. Find the laptop.</p></div>
+  </div>
+  <div class="rodwrap"><svg id="rod" role="img" aria-label="A measuring rod marked with the 24 hours and the time in Nairobi"></svg><div class="in"><p>The 24-hour day was an Egyptian idea. It lasted.</p></div></div>
+</section>
+
+<section class="state pap" data-tone="pap"><div class="in">
+  <svg id="cart" role="img" aria-label="The letters N, M and A in hieroglyphs inside a royal name ring"></svg>
+  <p class="cap">NMA, as a scribe would have written it.</p>
+  <p class="say" id="say">Every kingdom ran on three things: a message that arrives, a door that holds and a record nobody loses. So does your business.</p>
+  <p class="fact">Builders dipped a cord in red ochre, pulled it tight and snapped it to mark a straight line.</p>
+</div><canvas id="cord" aria-hidden="true"></canvas></section>
+
+<section class="yard" id="how" data-tone="pap">
+  <div class="stage"><div class="sh pap" id="sheet"></div><div class="sh ring"></div><div class="sh nite"></div>
+    <h2 class="in">Built in the right order</h2>
+    <canvas id="temple" role="img" aria-label="NMA’s logo building itself as a stone monument: five partner blocks, three stones, then the green one, until night falls and it lights up"></canvas>
+    <div class="steps in"><div class="wrap">
+      <div class="course" id="course" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+      <ol id="steps">
+        <li class="on"><h3>Read the ground</h3><p>We look at what you already have before we suggest anything new.</p></li>
+        <li><h3>Lay the base</h3><p>Power, lifts and machines come from five makers whose names you know.</p></li>
+        <li><h3>Raise three stones</h3><p>Telecoms, security and software, cut to fit each other.</p></li>
+        <li><h3>Set the green stone</h3><p>The last piece is yours: the part of your business that gets to grow.</p></li>
+        <li><h3>Light the lamps</h3><p>Your day ends. Your systems don’t.</p></li>
+      </ol>
+    </div></div>
+  </div>
+</section>
+
+<section class="stone dark" id="stone" data-tone="dark"><canvas id="walk" role="img" aria-label="A crew of hieroglyph figures hauling a block of stone marked with NMA’s logo"></canvas><div class="in">
+  <h2>Good stone, from five quarries</h2>
+  <p class="lead">Egyptian masons marked each block in red with where it came from. These are our partners.</p>
+  <ul class="ashlar" id="ashlar">
+    <li class="s6"><b>KONE</b><span>Lifts and escalators</span></li>
+    <li class="s4"><b>HP</b><span>Computers and printers</span></li>
+    <li class="full"><b>CUMMINS</b><span>Engines and generators</span></li>
+    <li class="s5"><b>PERKINS</b><span>Diesel engines</span></li>
+    <li class="s5b"><b>LENOVO</b><span>Computers and servers</span></li>
+  </ul>
+</div></section>
+
+<section class="jobs pap" id="jobs" data-tone="pap"><canvas id="burn" aria-hidden="true"></canvas><div class="in">
+  <h2>Three old jobs, done the new way</h2>
+  <p class="lead">A messenger, a guard and a scribe. Try all three.</p>
+
+  <article class="job"><header><svg data-g="legs" aria-hidden="true"></svg><h3>The messenger</h3><em>Telecommunications</em><span id="c-msg"></span></header>
+    <div class="big"><canvas id="t-msg" role="img" aria-label="A chain of hilltop beacons passing a fire signal to a distant city"></canvas></div>
+    <div class="tx"><p>Armies once sent news by fire, hilltop to hilltop. Tap to send yours. We do it with fibre, radio and voice.</p>
+    <ul><li>Office networks and Wi-Fi</li><li>Fibre and radio links</li><li>Phone systems over the internet</li></ul></div></article>
+
+  <article class="job"><header><svg data-g="jackal" aria-hidden="true"></svg><h3>The guard</h3><em>Cybersecurity</em><span id="c-grd"></span></header>
+    <div class="big"><canvas id="t-grd" role="img" aria-label="A vault ringed by stones that rise wherever an intruder approaches"></canvas></div>
+    <div class="tx"><p>Tap the sand to send a thief. The wall rises wherever it’s touched. One seal in Tutankhamun’s tomb held for over 3,200 years, so the bar is high.</p>
+    <ul><li>Firewalls and monitoring</li><li>Backups that restore</li><li>Teams who can spot a scam</li></ul></div></article>
+
+  <article class="job" id="scribe"><header><svg data-g="kit" aria-hidden="true"></svg><h3>The scribe</h3><em>Software development</em><span id="c-scr"></span></header>
+    <div class="big scribe"><label for="nm">Write a name</label><input id="nm" maxlength="14" placeholder="Your business" autocomplete="off" spellcheck="false"><svg id="name" role="img" aria-label="The name in hieroglyphs"></svg></div>
+    <div class="tx"><p>Scribes kept the whole kingdom on file. Type a name and ours will write it, sound by sound, the way they did.</p>
+    <ul><li>Websites and mobile apps</li><li>Systems for stock, sales and staff</li><li>Links between the tools you use</li></ul></div></article>
+</div></section>
+
+<section class="turn pap" data-tone="pap"><div class="in"><p class="fact">Egyptians said a scarab rolled the sun into each new day. Yours starts here.</p></div><canvas id="scarab" role="img" aria-label="A scarab rolling the sun along the ground"></canvas></section>
+
+<section class="letter pap" id="talk" data-tone="pap"><div class="in">
+  <h2>Send a messenger</h2>
+  <div class="two">
+    <div class="sheet" id="lsheet"><svg aria-hidden="true"></svg><form id="form" autocomplete="off">
+      <label for="f-name">From<input id="f-name" placeholder="Your name and business"></label>
+      <label for="f-need">About<select id="f-need"><option>Telecommunications</option><option>Cybersecurity</option><option>Software development</option><option>Not sure yet</option></select></label>
+      <label for="f-msg">Message<textarea id="f-msg" placeholder="Our office Wi-Fi drops every afternoon"></textarea></label>
+      <div class="sealrow"><button class="seal" id="seal" aria-label="Seal the letter and copy it"></button><p id="said" role="status">Press the seal to copy your letter.</p></div>
+    </form></div>
+    <div class="arch" id="arch"><svg viewBox="0 0 470 430" role="img" aria-label="A stone arch: The Arch Place, Nyangumi Road, Kilimani, Nairobi"></svg>
+      <div class="reach"><a href="tel:+254746712712">+254 746 712 712</a><a href="mailto:info@nmasolutions.co.ke">info@nmasolutions.co.ke</a></div></div>
+  </div>
+</div></section>
+
+<section class="gate pap" id="gate" data-tone="pap"><div class="gs"><p class="gt">What you trust us with stays sealed.</p><canvas class="door" id="doorL" aria-hidden="true"></canvas><canvas class="door r" id="doorR" aria-hidden="true"></canvas><canvas id="gfx" aria-hidden="true"></canvas><div id="gseal" aria-hidden="true"></div></div></section>
+</main>
+
+<footer class="end dark" id="end" data-tone="dark"><div class="in">
+  <h2>Carved to last. Call us to start.</h2>
+  <div class="carve" id="carve" role="img" aria-label="NMA, carved and gilded"></div>
+  <div class="foot"><address>The Arch Place, Nyangumi Road<br>Kilimani, Nairobi</address><p>Postal address<br>6392-00100, Nairobi</p><p><a href="tel:+254746712712">+254 746 712 712</a><br><a href="mailto:info@nmasolutions.co.ke">info@nmasolutions.co.ke</a></p><div class="by"><span>© 2026 NMA Solutions Limited</span><a href="https://maskamyll.com" target="_blank" rel="noopener">Designed and built by <b>Khalid Rabe</b></a></div></div>
+</div></footer>
+<script src="glyphs.js"></script>
+<script src="app.js" onerror="document.documentElement.className=''"></script>
+</body>
+</html>
