@@ -1,6 +1,6 @@
-# NMA Solutions, papyrus version
+# NMA Solutions website demo
 
-A second design for the NMA Solutions website demo. The idea: every kingdom needed a messenger, a guard and a scribe, which are NMA's three services: telecommunications, cybersecurity and software.
+The idea: every kingdom needed a messenger, a guard and a scribe, which are NMA's three services: telecommunications, cybersecurity and software.
 
 Plain HTML, CSS and JavaScript. There is no build step and there are no libraries. All the art is drawn in code.
 
@@ -10,7 +10,7 @@ Plain HTML, CSS and JavaScript. There is no build step and there are no librarie
 python3 -m http.server
 ```
 
-Then open <http://localhost:8000/papyrus/> from the root of the repository.
+Then open <http://localhost:8000/>.
 
 ## Files
 
@@ -19,7 +19,7 @@ Then open <http://localhost:8000/papyrus/> from the root of the repository.
 | `index.html` | Every section, its text and its styles |
 | `app.js` | The torchlit wall, the stone logo, the three demos and the scroll transitions |
 | `glyphs.js` | Hieroglyph outlines |
-| `logo/` | The logo in gold (for dark backgrounds) and ink (for light ones) |
+| `logo/` | The logo in gold (for dark backgrounds) and ink (for light ones), and the browser icon |
 
 ## Before it goes live for NMA
 
